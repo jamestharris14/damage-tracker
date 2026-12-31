@@ -23,8 +23,5 @@ Tracks incoming damage and `0` (blocked) hits sorted by attack style (**Melee**,
 ## Running Locally in Developer Mode
 
 ```powershell
-cd "c:\Users\tharris\Desktop\New folder"
-$env:JAVA_HOME = "C:\Program Files\JetBrains\PyCharm 2023.2.3\jbr"
-$env:GRADLE_USER_HOME = "c:\Users\tharris\Desktop\New folder\.gradle\user-home"
-.\gradlew.bat run
+./gradlew run
 ```
